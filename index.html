@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d18">
+  <meta name="description" content="TurboTech Informática: manutenção de computadores e notebooks, formatação, montagem, otimização, backup e suporte técnico. Solicite seu orçamento pelo WhatsApp.">
+  <title>TurboTech Informática | Tecnologia que move você</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/logo-turbotech.webp">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="particleCanvas" aria-hidden="true"></canvas>
+  <div class="scroll-progress" aria-hidden="true"><span id="progressBar"></span></div>
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Navegação principal">
+      <a class="brand" href="#top" aria-label="TurboTech Informática - início"><img class="brand-logo" src="assets/logo-turbotech.webp" alt="TurboTech Informática"></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
+      <div class="nav-links" id="navLinks">
+        <a href="#inicio">Início</a><a href="#servicos">Serviços</a><a href="#diferenciais">Diferenciais</a><a href="#processo">Como funciona</a>
+        <a class="nav-cta" href="https://wa.me/5565984172653?text=Ol%C3%A1%21%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener">Solicitar orçamento <b>↗</b></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-grid"></div><div class="orb orb-one"></div><div class="orb orb-two"></div>
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <div class="eyebrow reveal"><span class="live-dot"></span> TECNOLOGIA • DESEMPENHO • CONFIANÇA</div>
+          <h1 class="reveal delay-1">Seu mundo conectado.<br><span class="gradient-text">Seu equipamento</span><br>no máximo.</h1>
+          <p class="hero-description reveal delay-2">Soluções inteligentes em informática para você trabalhar, estudar e aproveitar a tecnologia sem complicação.</p>
+          <div class="hero-actions reveal delay-3">
+            <a class="button button-primary" href="https://wa.me/5565984172653?text=Ol%C3%A1%21%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener"> <span>Falar com um técnico</span><b>↗</b></a>
+            <a class="button button-ghost" href="#servicos">Conhecer serviços <span>↓</span></a>
+          </div>
+          <div class="hero-proof reveal delay-3"><div class="proof-avatars"><span>TT</span><span>IT</span><span>+</span></div><p><strong>Atendimento especializado</strong><small>Cuidado técnico em cada detalhe.</small></p></div>
+        </div>
+        <div class="hero-visual reveal delay-2">
+          <div class="visual-glow"></div>
+          <div class="hero-image-wrap"><img src="https://images.unsplash.com/photo-1593640408182-31c70c8268f5?auto=format&fit=crop&w=1200&q=85" alt="Setup moderno de computador com iluminação tecnológica" fetchpriority="high" decoding="async" fetchpriority="high" decoding="async"></div>
+          <div class="floating-card card-performance"><span class="mini-icon">⌁</span><div><small>FOCO EM</small><strong>Performance</strong></div><span class="card-check">✓</span></div>
+          <div class="floating-card card-tech"><span class="tech-icon">✳</span><div><small>SUPORTE</small><strong>Especializado</strong></div></div>
+          <div class="visual-caption"><span></span> TECNOLOGIA SEM LIMITES</div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#servicos"><span></span> ROLE PARA EXPLORAR</a>
+    </section>
+
+    <section class="trust-strip">
+      <div class="container trust-inner"><span>TECNOLOGIA COM PROPÓSITO</span><i></i><span>ATENDIMENTO PERSONALIZADO</span><i></i><span>SOLUÇÕES SOB MEDIDA</span><i></i><span>SEU EQUIPAMENTO EM BOAS MÃOS</span></div>
+    </section>
+
+    <section class="section services-section" id="servicos">
+      <div class="container">
+        <div class="section-heading reveal"><div><div class="eyebrow"><span class="eyebrow-line"></span> O QUE FAZEMOS</div><h2>Tecnologia funcionando<br><span class="gradient-text">do jeito que deve ser.</span></h2></div><p>Do diagnóstico à otimização, cuidamos do que é essencial para sua rotina digital.</p></div>
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-photo"><img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=900&q=85" alt="Computador desktop aberto para manutenção" loading="lazy"><span class="photo-shade"></span></div><div class="service-top"><span class="service-number">01 / HARDWARE</span><span class="service-icon">▦</span></div><h3>Manutenção de PCs</h3><p>Diagnóstico, reparos e manutenção preventiva para manter seu computador confiável.</p><a href="#contato" class="text-link" data-service="Manutenção de PCs">Quero esse serviço <span>↗</span></a></article>
+          <article class="service-card reveal delay-1">
+            <div class="service-photo"><img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=85" alt="Notebook sobre bancada" loading="lazy"><span class="photo-shade"></span></div><div class="service-top"><span class="service-number">02 / NOTEBOOKS</span><span class="service-icon">▱</span></div><h3>Manutenção de notebooks</h3><p>Cuidados técnicos, limpeza, avaliação de componentes e solução de falhas.</p><a href="#contato" class="text-link" data-service="Manutenção de notebooks">Quero esse serviço <span>↗</span></a></article>
+          <article class="service-card reveal delay-2">
+            <div class="service-photo"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85" alt="Notebook com tela de trabalho" loading="lazy"><span class="photo-shade"></span></div><div class="service-top"><span class="service-number">03 / SOFTWARE</span><span class="service-icon">⌘</span></div><h3>Formatação e instalação</h3><p>Sistema operacional, drivers e programas essenciais com configuração adequada.</p><a href="#contato" class="text-link" data-service="Formatação e instalação">Quero esse serviço <span>↗</span></a></article>
+          <article class="service-card reveal">
+            <div class="service-photo"><img src="https://images.unsplash.com/photo-1587202372634-32705e3bf49c?auto=format&fit=crop&w=900&q=85" alt="Componentes de computador de alto desempenho" loading="lazy"><span class="photo-shade"></span></div><div class="service-top"><span class="service-number">04 / PERFORMANCE</span><span class="service-icon">↗</span></div><h3>Otimização</h3><p>Mais agilidade para seu equipamento com ajustes e análise de desempenho.</p><a href="#contato" class="text-link" data-service="Otimização de computador">Quero esse serviço <span>↗</span></a></article>
+          <article class="service-card reveal delay-1">
+            <div class="service-photo"><img src="https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?auto=format&fit=crop&w=900&q=85" alt="Dispositivos de armazenamento e backup" loading="lazy"><span class="photo-shade"></span></div><div class="service-top"><span class="service-number">05 / SEGURANÇA</span><span class="service-icon">⬡</span></div><h3>Backup de arquivos</h3><p>Organização e cópia de segurança para ajudar a proteger seus dados importantes.</p><a href="#contato" class="text-link" data-service="Backup de arquivos">Quero esse serviço <span>↗</span></a></article>
+          <article class="service-card reveal delay-2">
+            <div class="service-photo"><img src="https://images.unsplash.com/photo-1612815154858-60aa4c59eaa6?auto=format&fit=crop&w=900&q=85" alt="Impressora de escritório" loading="lazy"><span class="photo-shade"></span></div><div class="service-top"><span class="service-number">06 / IMPRESSÃO</span><span class="service-icon">▤</span></div><h3>Suporte para impressoras</h3><p>Avaliação de falhas, configuração e suporte para o funcionamento correto.</p><a href="#contato" class="text-link" data-service="Suporte para impressoras">Quero esse serviço <span>↗</span></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature-section" id="diferenciais">
+      <div class="container feature-layout">
+        <div class="feature-visual reveal">
+          <div class="feature-image"><img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=1100&q=85" alt="Profissional trabalhando em equipamento eletrônico"></div>
+          <div class="feature-stamp"><span>TT</span><small>TECNOLOGIA<br>COM ATITUDE</small></div>
+          <div class="feature-outline"></div>
+        </div>
+        <div class="feature-copy">
+          <div class="eyebrow reveal"><span class="eyebrow-line"></span> POR QUE TURBOTECH?</div>
+          <h2 class="reveal delay-1">Mais que consertar.<br><span class="gradient-text">É cuidar da sua conexão.</span></h2>
+          <p class="feature-intro reveal delay-2">Acreditamos que tecnologia precisa facilitar sua vida. Por isso, cada atendimento começa com atenção ao seu problema e termina com uma solução pensada para sua necessidade.</p>
+          <div class="benefit-list">
+            <div class="benefit reveal"><span>01</span><div><strong>Diagnóstico cuidadoso</strong><p>Avaliamos o equipamento antes de indicar o serviço.</p></div><b>↗</b></div>
+            <div class="benefit reveal"><span>02</span><div><strong>Transparência no atendimento</strong><p>Explicações claras para você entender cada etapa.</p></div><b>↗</b></div>
+            <div class="benefit reveal"><span>03</span><div><strong>Soluções sob medida</strong><p>O serviço certo para sua necessidade e seu equipamento.</p></div><b>↗</b></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="process-section" id="processo">
+      <div class="container">
+        <div class="section-heading centered reveal"><div><div class="eyebrow"><span class="eyebrow-line"></span> SIMPLES E DIRETO</div><h2>Resolver é mais fácil<br><span class="gradient-text">com a TurboTech.</span></h2></div><p>Você explica. A gente avalia. Juntos encontramos o melhor caminho.</p></div>
+        <div class="process-grid">
+          <div class="process-step reveal"><span class="step-index">01</span><div class="step-symbol">☏</div><h3>Entre em contato</h3><p>Conte o que está acontecendo com seu equipamento pelo WhatsApp.</p></div>
+          <div class="process-connector"></div>
+          <div class="process-step reveal delay-1"><span class="step-index">02</span><div class="step-symbol">⌕</div><h3>Receba a orientação</h3><p>Vamos entender sua necessidade e orientar os próximos passos.</p></div>
+          <div class="process-connector"></div>
+          <div class="process-step reveal delay-2"><span class="step-index">03</span><div class="step-symbol">✧</div><h3>Tenha a solução</h3><p>Com a aprovação do serviço, cuidamos do seu equipamento.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section" id="contato">
+      <div class="cta-pattern"></div>
+      <div class="container cta-content reveal">
+        <div class="eyebrow"><span class="live-dot"></span> VAMOS RESOLVER?</div>
+        <h2>Seu próximo clique<br>pode ser a <span>solução.</span></h2>
+        <p>Fale com a TurboTech e solicite uma avaliação para seu equipamento.</p>
+        <a class="button button-light" href="https://wa.me/5565984172653?text=Ol%C3%A1%21%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener">Solicitar orçamento pelo WhatsApp <b>↗</b></a>
+        <small>WHATSAPP COMERCIAL · (65) 98417-2653</small>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-main">
+      <a class="brand footer-brand" href="#top" aria-label="TurboTech Informática - voltar ao início"><img class="brand-logo footer-logo" src="assets/logo-turbotech.webp" alt="TurboTech Informática"></a>
+      <p>Tecnologia, cuidado e desempenho para acompanhar você.</p>
+      <div class="footer-contact"><small>FALE COM A GENTE</small><a href="https://wa.me/5565984172653" target="_blank" rel="noopener">(65) 98417-2653 ↗</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> TurboTech Informática. Todos os direitos reservados.</span><a href="#top">Voltar ao topo ↑</a><span>Feito para conectar.</span></div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/5565984172653?text=Ol%C3%A1%21%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="Conversar pelo WhatsApp"><span class="whatsapp-pulse"></span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.02 3A12.9 12.9 0 0 0 4.9 22.43L3.2 28.7l6.42-1.68A12.96 12.96 0 1 0 16.02 3Zm0 23.57c-1.97 0-3.9-.53-5.58-1.53l-.4-.24-3.81 1 1.02-3.72-.26-.42a10.6 10.6 0 1 1 9.03 4.91Zm5.82-7.94c-.32-.16-1.9-.94-2.2-1.05-.3-.1-.51-.16-.73.16-.21.32-.84 1.05-1.03 1.26-.19.22-.38.24-.7.08-.32-.16-1.36-.5-2.6-1.6-.96-.85-1.61-1.9-1.8-2.22-.19-.32-.02-.5.14-.66.14-.14.32-.38.48-.56.16-.19.21-.32.32-.54.1-.21.05-.4-.03-.56-.08-.16-.73-1.76-1-2.4-.27-.63-.54-.54-.73-.55h-.62c-.22 0-.57.08-.86.4-.3.32-1.13 1.1-1.13 2.68s1.16 3.1 1.32 3.31c.16.22 2.28 3.49 5.52 4.89.77.33 1.37.53 1.84.68.77.24 1.47.21 2.02.13.62-.1 1.9-.78 2.17-1.53.27-.75.27-1.4.19-1.53-.08-.13-.3-.21-.62-.37Z"/></svg></a>
+
+  <script src="script.js"></script>
+</body>
+</html>
